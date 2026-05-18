@@ -1,0 +1,19 @@
+# requirements.txt - Gesture Recognition System Dependencies
+# Install with: pip3 install -r requirements.txt
+
+# Core computer vision
+opencv-python>=4.9.0.80
+mediapipe>=0.10.30
+
+# Mouse and keyboard control
+pyautogui>=0.9.54
+
+# OCR for air writing
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Numerical computing
+numpy>=1.26.0
+
+# Active window detection (Windows only — macOS uses AppleScript built-in)
+pygetwindow==0.0.9; sys_platform == "win32"
